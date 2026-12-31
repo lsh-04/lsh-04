@@ -1,5 +1,5 @@
 <div align="center">
-  <h3>⏱️ Tech</h3>
+  <h3>⏱️ Tech Stack</h3>
   
   [![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,postgres,docker)](https://skillicons.dev)<br>
   [![My Skills](https://skillicons.dev/icons?i=kotlin,redis,kubernetes)](https://skillicons.dev)<br>
